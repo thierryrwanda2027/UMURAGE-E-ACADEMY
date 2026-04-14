@@ -45,12 +45,12 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "YOUR_FIREBASE_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_ID",
-  appId: "YOUR_APP_ID",
+  apiKey: "AIzaSyAWhuAoKjFcdrJhlVwosN-mTOEcGr2R2XU",
+  authDomain: "umurage-e-academy.firebaseapp.com",
+  projectId: "umurage-e-academy",
+  storageBucket: "umurage-e-academy.firebasestorage.app",
+  messagingSenderId: "884322187740",
+  appId: "1:884322187740:web:0611a6649fc1a97c9c7719"
 };
 
 const app = initializeApp(firebaseConfig);
