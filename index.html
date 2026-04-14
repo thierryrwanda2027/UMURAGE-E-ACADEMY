@@ -5,34 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>UMURAGE E-ACADEMY</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="manifest" href="manifest.json" />
     <meta name="theme-color" content="#004C97" />
-    <link rel="icon" href="icon.svg" type="image/svg+xml" />
   </head>
   <body>
     <header>
       <h1>UMURAGE E-ACADEMY</h1>
-      <button
-        id="logoutBtn"
-        class="hidden btn-primary"
-        style="background-color: white; color: var(--trust-blue)"
-      >
+      <button id="logoutBtn" class="hidden btn-primary" style="background-color: white; color: var(--trust-blue)">
         Logout
       </button>
     </header>
 
     <section id="loginSection" class="view active">
-    <div class="card">
-  <h2>Welcome to Peer Certification</h2>
-  <p>Log in or create an account to access the training vault and simulator.</p>
-  <input type="email" id="email" placeholder="Email" />
-  <input type="password" id="password" placeholder="Password (min 6 chars)" />
-  <button id="loginActionBtn" class="btn-primary">Login</button>
-  
-  <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
-  <p style="text-align: center; font-size: 14px; margin-bottom: 10px;">Don't have an account?</p>
-  <button id="signUpActionBtn" class="btn-success" style="width: 100%;">Create Account</button>
-</div>
+      <div class="card">
+        <h2>Welcome to Peer Certification</h2>
+        <p>Log in or create an account to access the training vault and simulator.</p>
+        <input type="email" id="email" placeholder="Email" />
+        <input type="password" id="password" placeholder="Password (min 6 chars)" />
+        
+        <p id="authFeedback" class="error" style="text-align: center; margin: 5px 0; min-height: 20px;"></p>
+        
+        <button id="loginActionBtn" class="btn-primary" style="width: 100%;">Login</button>
+        
+        <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+        <p style="text-align: center; font-size: 14px; margin-bottom: 10px;">Don't have an account?</p>
+        <button id="signUpActionBtn" class="btn-success" style="width: 100%;">Create Account</button>
+      </div>
     </section>
 
     <section id="adminSection" class="view hidden">
@@ -48,42 +45,16 @@
         <h2>Gate 1: The Knowledge Vault</h2>
         <div class="module">
           <h3>Module 1: HIV Prevention</h3>
-          <p>
-            <strong>PrEP (Pre-Exposure Prophylaxis):</strong> Medication taken
-            by people at risk for HIV to prevent getting HIV from sex or
-            injection drug use. When taken as prescribed, it is highly
-            effective.
-          </p>
-          <p>
-            <strong>PEP (Post-Exposure Prophylaxis):</strong> Emergency
-            medication taken after possible exposure to HIV. It must be started
-            within <strong>72 hours</strong> of exposure to be effective.
-          </p>
-          <p>
-            <strong>Window Period:</strong> The time between potential exposure
-            to HIV and when a test can accurately detect it. A person can still
-            transmit the virus during this period even if their test is
-            negative.
-          </p>
+          <p><strong>PrEP (Pre-Exposure Prophylaxis):</strong> Medication taken by people at risk for HIV to prevent getting HIV. Highly effective.</p>
+          <p><strong>PEP (Post-Exposure Prophylaxis):</strong> Emergency medication taken after possible exposure. Must be started within <strong>72 hours</strong>.</p>
+          <p><strong>Window Period:</strong> The time between exposure to HIV and when a test can detect it. The virus can still be transmitted during this period.</p>
         </div>
         <div class="module">
           <h3>Module 2: Mental Health Stigma</h3>
-          <p>
-            <strong>Active Listening:</strong> Focus on truly hearing the person
-            without immediately offering solutions or judgments. Use phrases
-            like: "I hear that you are hurting" or "That sounds really
-            difficult."
-          </p>
-          <p>
-            <strong>Reducing Stigma:</strong> Avoid judgmental language.
-            Maintain strict confidentiality to build trust. Understand that
-            seeking help for mental health or sexual health is an act of
-            courage, not weakness.
-          </p>
+          <p><strong>Active Listening:</strong> Truly hearing the person without judging. Use phrases like: "I hear that you are hurting."</p>
+          <p><strong>Reducing Stigma:</strong> Avoid judgmental language. Maintain strict confidentiality. Seeking help is an act of courage.</p>
         </div>
-        <button id="startQuizBtn" class="btn-primary">
-          I have read the modules. Start Quiz.
-        </button>
+        <button id="startQuizBtn" class="btn-primary">I have read the modules. Start Quiz.</button>
       </div>
     </section>
 
@@ -93,89 +64,48 @@
         <p>You must score 100% to pass.</p>
         <div id="quizContainer">
           <div class="question-block">
-            <p>
-              <strong>Question 1:</strong> What is the maximum timeframe to
-              start PEP after potential HIV exposure?
-            </p>
+            <p><strong>1:</strong> What is the maximum timeframe to start PEP after potential HIV exposure?</p>
             <select id="q1">
               <option value="">Select an answer...</option>
               <option value="wrong">24 Hours</option>
               <option value="correct">72 Hours</option>
               <option value="wrong">1 Week</option>
-              <option value="wrong">30 Days</option>
             </select>
           </div>
           <div class="question-block">
-            <p>
-              <strong>Question 2:</strong> What is the primary purpose of PrEP?
-            </p>
+            <p><strong>2:</strong> What is the primary purpose of PrEP?</p>
             <select id="q2">
               <option value="">Select an answer...</option>
-              <option value="wrong">To cure HIV</option>
               <option value="wrong">Emergency treatment after exposure</option>
-              <option value="correct">
-                Taken before exposure to prevent HIV infection
-              </option>
+              <option value="correct">Taken before exposure to prevent HIV infection</option>
               <option value="wrong">To treat mental health</option>
             </select>
           </div>
           <div class="question-block">
-            <p>
-              <strong>Question 3:</strong> What does the "window period" refer
-              to in HIV testing?
-            </p>
+            <p><strong>3:</strong> What does the "window period" refer to in HIV testing?</p>
             <select id="q3">
               <option value="">Select an answer...</option>
-              <option value="wrong">
-                The time of day testing is available
-              </option>
-              <option value="correct">
-                The time between exposure and when a test can detect HIV
-              </option>
+              <option value="correct">The time between exposure and when a test can detect HIV</option>
               <option value="wrong">The duration PEP is effective</option>
-              <option value="wrong">
-                The time it takes to get results back
-              </option>
             </select>
           </div>
           <div class="question-block">
-            <p>
-              <strong>Question 4:</strong> Which of the following is an example
-              of active listening?
-            </p>
+            <p><strong>4:</strong> Which of the following is an example of active listening?</p>
             <select id="q4">
               <option value="">Select an answer...</option>
               <option value="wrong">"Just get over it."</option>
-              <option value="wrong">"You shouldn't have done that."</option>
               <option value="correct">"I hear that you are hurting."</option>
-              <option value="wrong">
-                "I know exactly how you feel, the same thing happened to me."
-              </option>
             </select>
           </div>
           <div class="question-block">
-            <p>
-              <strong>Question 5:</strong> How can a peer mentor effectively
-              reduce stigma?
-            </p>
+            <p><strong>5:</strong> How can a peer mentor effectively reduce stigma?</p>
             <select id="q5">
               <option value="">Select an answer...</option>
-              <option value="correct">
-                By using non-judgmental language and maintaining confidentiality
-              </option>
-              <option value="wrong">
-                By gossiping about the mentee's problems
-              </option>
-              <option value="wrong">
-                By telling the mentee what they did wrong
-              </option>
-              <option value="wrong">
-                By avoiding conversations about sexual health
-              </option>
+              <option value="correct">By using non-judgmental language and maintaining confidentiality</option>
+              <option value="wrong">By telling the mentee what they did wrong</option>
             </select>
           </div>
         </div>
-        <br />
         <button id="submitQuizBtn" class="btn-primary">Submit Answers</button>
         <p id="quizFeedback" class="error"></p>
       </div>
@@ -184,23 +114,13 @@
     <section id="simSection" class="view hidden">
       <div class="card">
         <h2>Gate 3: Empathy Simulator</h2>
-        <p>
-          <strong>Scenario:</strong> Eric (19, Kigali) is terrified he was
-          exposed to HIV but is too scared of clinic stigma to get tested.
-        </p>
+        <p><strong>Scenario:</strong> Eric (19, Kigali) is terrified he was exposed to HIV but is too scared of clinic stigma to get tested.</p>
         <div id="chatBox">
-          <p class="eric-msg">
-            <strong>Eric:</strong> Bro, I messed up. I think I need a test, but
-            if anyone sees me at the clinic, my life is over. I can't go.
-          </p>
+          <p class="eric-msg"><strong>Eric:</strong> Bro, I messed up. I think I need a test, but if anyone sees me at the clinic, my life is over. I can't go.</p>
         </div>
-        <input
-          type="text"
-          id="userInput"
-          placeholder="What do you say to Eric?"
-        />
+        <input type="text" id="userInput" placeholder="What do you say to Eric?" />
         <button id="sendMsgBtn" class="btn-primary">Send</button>
-        <p id="simFeedback"></p>
+        <p id="simFeedback" style="color: #666; font-style: italic; margin-top: 10px;"></p>
       </div>
     </section>
 
@@ -209,27 +129,10 @@
         <h2>Certification Complete</h2>
         <canvas id="certCanvas" width="600" height="400"></canvas>
         <br />
-        <button id="downloadCertBtn" class="btn-success">
-          Download Certificate
-        </button>
+        <button id="downloadCertBtn" class="btn-success">Download Certificate</button>
       </div>
     </section>
 
     <script type="module" src="app.js"></script>
-    <script>
-      if ("serviceWorker" in navigator) {
-        navigator.serviceWorker
-          .register("/sw.js")
-          .then((registration) => {
-            console.log(
-              "ServiceWorker registration successful with scope: ",
-              registration.scope,
-            );
-          })
-          .catch((err) => {
-            console.log("ServiceWorker registration failed: ", err);
-          });
-      }
-    </script>
   </body>
 </html>
