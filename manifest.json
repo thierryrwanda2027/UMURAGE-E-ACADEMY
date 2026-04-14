@@ -1,0 +1,16 @@
+{
+  "name": "UMURAGE E-ACADEMY",
+  "short_name": "UMURAGE",
+  "description": "Progressive Web App designed to certify Rwandan youth as peer health educators.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#F4F7F6",
+  "theme_color": "#004C97",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
